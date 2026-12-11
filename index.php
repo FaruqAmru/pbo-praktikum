@@ -7,7 +7,10 @@ use Pbo\MarketPlace\Produk;
 // objek
 $produk = new Produk();
 
-$produk->setKode('P0001')->setNama('Laptop')->setHarga(100000000)->setStok(5);
+$produk->setKode('P0001')
+        ->setNama('Laptop')
+        ->setHarga(100000000)
+        ->setStok(5);
 
 //hasil
 echo "Produk: ". $produk->getNama();
